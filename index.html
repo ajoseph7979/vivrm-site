@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vivrm · AI, data and analytics Center of Excellence in Kochi</title>
+<meta name="description" content="Vivrm is an AI, data and analytics Center of Excellence in Kochi, India. We build and run dedicated teams for US businesses in staffing, commercial real estate, supply chain and GCCs.">
+<meta property="og:title" content="Vivrm · AI, data and analytics Center of Excellence in Kochi">
+<meta property="og:description" content="Dedicated Kochi teams that help US businesses decide faster and better.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1576242112365-49e5d83e1b31?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=75">
+<meta property="og:url" content="https://www.vivrm.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://www.vivrm.com/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  an enterprise firm's front door: calm, large, photographic, almost no colour
+   IDEA   an enterprise platform site: sticky bar, photo hero, figures strip, tabbed explorer with product screens, photo bands, footer
+   PICTURE full-bleed photos per section; white sample software screens float over them
+   COLOUR near-black #07090f ground, warm white ink, one gold accent #d9b866 from the logo; colour only inside screens
+   TYPE   Inter Tight for headlines and figures, Inter for text
+   LAYOUT laptop: bands to 1240px, split headline/text, photo + screen pairs; phone: one column, tabs scroll sideways */
+:root{color-scheme:dark;--bg:#07090f;--bg2:#0d1119;--ink:#f4f3ef;--mute:#a7adb9;--line:rgba(255,255,255,.13);--gold:#d9b866}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p{margin:0}
+a{color:inherit}
+img{display:block;max-width:100%}
+.band{padding:clamp(56px,7vw,112px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.lab{font-size:14px;font-weight:500;color:var(--gold);margin-bottom:16px}
+.h2{font:400 clamp(34px,4.2vw,58px)/1.04 "Inter Tight",Inter,sans-serif;letter-spacing:-.025em;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;font:500 15px Inter,sans-serif;text-decoration:none;border:1px solid var(--ink);color:var(--ink);background:none;cursor:pointer}
+.btn.w{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.w:hover{background:var(--gold);border-color:var(--gold)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.logo{font:600 26px/1 "Inter Tight",sans-serif;letter-spacing:-.035em;display:inline-flex;align-items:baseline;text-decoration:none;color:var(--ink)}
+.logo .ii{display:inline-block;position:relative;width:.11em;height:.53em;background:currentColor;margin:0 .07em 0 .06em}
+.logo .ii::after{content:"";position:absolute;left:50%;top:-.29em;width:.17em;height:.17em;margin-left:-.085em;background:var(--gold)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:24px;height:68px;padding:0 max(5vw,16px);background:rgba(7,9,15,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;gap:6px;margin-left:auto}
+.nav a{font-size:15px;color:var(--mute);text-decoration:none;padding:10px 12px}
+.nav a:hover{color:var(--ink)}
+.menu{display:none}
+@media(max-width:860px){.nav{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px) 16px}.nav.open{display:flex}.nav a{padding:12px 0;font-size:17px}.menu{display:inline-flex;margin-left:auto;min-height:44px;padding:8px 16px}.top .w{display:none}}
+</style>
+<header class="top">
+  <a class="logo" href="#home" aria-label="Vivrm home">v<span class="ii"></span>vrm</a>
+  <nav class="nav" id="nav" aria-label="Sections"><a href="#practices">Practices</a><a href="#work">Ways to work</a><a href="#kochi">Why Kochi</a><a href="#leadership">Leadership</a></nav>
+  <button class="btn menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <a class="btn w" href="#contact">Start a pilot</a>
+</header>
+
+<style>
+.hero{position:relative;min-height:min(94svh,880px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;padding-top:clamp(96px,14vw,200px);padding-bottom:0}
+.hero>img{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;object-position:70% center;animation:drift 30s ease-out both}
+@keyframes drift{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(7,9,15,.97) 0%,rgba(7,9,15,.9) 34%,rgba(7,9,15,.45) 62%,rgba(7,9,15,.15)),linear-gradient(0deg,rgba(7,9,15,.95) 0%,rgba(7,9,15,0) 40%)}
+.hero .in{position:relative;z-index:2;width:100%}
+.hero h1{font:400 clamp(42px,5.4vw,80px)/1.02 "Inter Tight",sans-serif;letter-spacing:-.03em;max-width:15ch;text-wrap:balance}
+.hero p{font-size:clamp(17px,1.5vw,19px);color:#d5d8de;max-width:34em;margin-top:24px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(56px,7vw,96px);border-top:1px solid var(--line)}
+.stats div{padding:24px 24px 36px;border-left:1px solid var(--line)}
+.stats div:first-child{border-left:0;padding-left:0}
+.stats b{display:block;font:400 clamp(32px,3.2vw,48px)/1 "Inter Tight",sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.stats span{display:block;font-size:15px;margin-top:10px}
+.stats em{display:block;font-size:13.5px;font-style:normal;color:var(--mute)}
+@media(max-width:900px){.hero::before{background:linear-gradient(0deg,rgba(7,9,15,.97) 0%,rgba(7,9,15,.85) 55%,rgba(7,9,15,.35))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){border-left:0;padding-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<section class="band hero" id="home" aria-label="Vivrm Center of Excellence">
+  <img src="https://images.unsplash.com/photo-1576242112365-49e5d83e1b31?auto=format&amp;fit=max&amp;q=72&amp;w=2200" srcset="https://images.unsplash.com/photo-1576242112365-49e5d83e1b31?auto=format&amp;fit=max&amp;q=72&amp;w=800 800w, https://images.unsplash.com/photo-1576242112365-49e5d83e1b31?auto=format&amp;fit=max&amp;q=72&amp;w=1200 1200w, https://images.unsplash.com/photo-1576242112365-49e5d83e1b31?auto=format&amp;fit=max&amp;q=72&amp;w=2200 2200w" sizes="100vw" alt="Office tower at dusk with lit floors" fetchpriority="high">
+  <div class="in">
+    <h1>An AI, data and analytics Center of Excellence in Kochi</h1>
+    <p>We build and run dedicated teams that help US businesses decide faster and better, at a fraction of the cost of building them at home.</p>
+    <div class="acts"><a class="btn w" href="#contact">Start a pilot</a><a class="btn" href="#practices">See the practices</a></div>
+    <div class="stats">
+      <div><b>30</b><span>years in data and AI</span><em>US, Europe and Asia</em></div>
+      <div><b>3</b><span>India CoEs built</span><em>for global organizations</em></div>
+      <div><b>100→450</b><span>team scaled in six years</span><em>Big Four delivery unit</em></div>
+      <div><b>$1B+</b><span>client benefits recorded</span><em>across industries</em></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,6vw,96px);align-items:end}
+.split .txt{display:grid;gap:16px;color:var(--mute);font-size:17px}
+.split .txt b{color:var(--ink);font-weight:500}
+.wide{position:relative;margin-top:clamp(36px,5vw,64px);aspect-ratio:21/9;overflow:hidden}
+.wide img{width:100%;height:100%;object-fit:cover;object-position:center 40%;transition:transform 1.2s ease}
+.wide:hover img{transform:scale(1.03)}
+.loop{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.loop div{padding:28px 24px 28px 0;border-right:1px solid var(--line);margin-right:24px}
+.loop div:last-child{border-right:0;margin-right:0}
+.loop b{display:block;font:400 clamp(36px,3.6vw,52px)/1 "Inter Tight",sans-serif;letter-spacing:-.02em}
+.loop b small{font-size:.42em;color:var(--mute);letter-spacing:0;margin-left:6px}
+.loop h3{font:500 17px Inter,sans-serif;margin-top:12px}
+.loop p{color:var(--mute);font-size:15px;margin-top:4px}
+.fine{font-size:13.5px;color:var(--mute);margin-top:12px}
+@media(max-width:800px){.split{grid-template-columns:1fr}.wide{aspect-ratio:4/3}.loop{grid-template-columns:1fr}.loop div{border-right:0;margin-right:0;border-top:1px solid var(--line)}}
+</style>
+<section class="band" id="approach">
+  <div class="in">
+    <p class="lab">One team model</p>
+    <div class="split">
+      <h2 class="h2">One standing team. Four practices. Decisions made faster.</h2>
+      <div class="txt">
+        <p>Each practice runs on the same model: a dedicated Kochi team that works inside your tools, to your hours and under your brand.</p>
+        <p><b>Humans on the loop.</b> AI agents handle the volume. Analysts check every output before it reaches you. Your people keep the decisions and the client relationships.</p>
+      </div>
+    </div>
+    <div class="wide"><img src="https://images.unsplash.com/photo-1723987251277-18fc0a1effd0?auto=format&amp;fit=max&amp;q=72&amp;w=1600" srcset="https://images.unsplash.com/photo-1723987251277-18fc0a1effd0?auto=format&amp;fit=max&amp;q=72&amp;w=800 800w, https://images.unsplash.com/photo-1723987251277-18fc0a1effd0?auto=format&amp;fit=max&amp;q=72&amp;w=1200 1200w, https://images.unsplash.com/photo-1723987251277-18fc0a1effd0?auto=format&amp;fit=max&amp;q=72&amp;w=1600 1600w" sizes="100vw" alt="Analyst working at a dashboard in an open office" loading="lazy"></div>
+    <div class="loop">
+      <div><b>1,000<small>profiles</small></b><h3>AI agents</h3><p>Source, sort and score at volume, overnight.</p></div>
+      <div><b>60<small>shortlisted</small></b><h3>Analyst check</h3><p>Every output reviewed by a trained analyst in Kochi.</p></div>
+      <div><b>8<small>placed</small></b><h3>You decide</h3><p>Fewer, better options, ready at the start of your day.</p></div>
+    </div>
+    <p class="fine">Illustrative month on one recruiting desk.</p>
+  </div>
+</section>
+
+<style>
+.px{background:var(--bg2)}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line);margin-top:clamp(28px,4vw,48px)}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;font:500 16px Inter,sans-serif;color:var(--mute);background:none;border:0;border-bottom:2px solid transparent;padding:14px 18px 14px 0;margin-right:18px;min-height:52px;cursor:pointer}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--gold)}
+.pp{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);padding-top:clamp(32px,4vw,56px);align-items:start}
+.pp[hidden]{display:none}
+.pp h3{font:400 clamp(28px,2.8vw,40px)/1.08 "Inter Tight",sans-serif;letter-spacing:-.02em;text-wrap:balance}
+.pp .lead{color:var(--mute);font-size:17px;margin-top:16px}
+.pts{list-style:none;padding:0;margin:24px 0 0;display:grid}
+.pts li{padding:12px 0;border-top:1px solid var(--line);color:var(--mute);font-size:15.5px}
+.pts b{color:var(--ink);font-weight:500}
+.kp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:28px;border-top:1px solid var(--line)}
+.kp div{padding:18px 16px 18px 0;border-bottom:1px solid var(--line)}
+.kp div:nth-child(odd){border-right:1px solid var(--line)}
+.kp div:nth-child(even){padding-left:18px}
+.kp b{display:block;font:400 clamp(28px,2.6vw,38px)/1 "Inter Tight",sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.kp span{display:block;font-size:14.5px;margin-top:8px}
+.kp em{display:block;font-size:13px;font-style:normal;color:var(--mute)}
+.media{position:relative;padding-bottom:56px}
+.media>img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.scr{position:absolute;left:-28px;bottom:0;width:min(400px,88%);background:#fff;color:#141821;border-radius:10px;box-shadow:0 24px 60px rgba(0,0,0,.45);font-size:13.5px;overflow:hidden}
+.scr header{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid #e7e8ec;font-weight:600}
+.scr header small{font-weight:500;font-size:12px;color:#5c6372;white-space:nowrap}
+.tag{font-size:12px;font-weight:600;padding:3px 8px;border-radius:20px;background:#f4ecd5;color:#6d5410;white-space:nowrap}
+.row{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) auto;gap:12px;align-items:center;padding:9px 16px;border-bottom:1px solid #f0f1f4}
+.row:last-of-type{border-bottom:0}
+.row small{display:block;color:#5c6372;font-size:12px}
+.bar{height:6px;border-radius:3px;background:#eceef2;overflow:hidden}
+.bar i{display:block;height:100%;width:var(--w);background:#141821;border-radius:3px}
+.row.hi .bar i{background:#c39a35}
+.ok{color:#1d6b3a;font-weight:600;font-size:12.5px;white-space:nowrap}
+.scr footer{padding:10px 16px;background:#f7f7f9;color:#5c6372;font-size:12.5px}
+.seg{display:inline-flex;border:1px solid #d9dce2;border-radius:6px;overflow:hidden}
+.seg button{font:600 12.5px Inter,sans-serif;border:0;background:#fff;color:#5c6372;padding:6px 10px;min-height:32px;cursor:pointer}
+.seg button[aria-pressed=true]{background:#141821;color:#fff}
+.met{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:14px 16px;gap:12px}
+.met b{display:block;font:500 24px "Inter Tight",sans-serif;letter-spacing:-.01em}
+.met small{color:#5c6372;font-size:12px}
+.sample{position:absolute;right:0;bottom:-26px;font-size:12.5px;color:var(--mute)}
+@media(max-width:960px){.pp{grid-template-columns:1fr}.media{order:-1}.scr{left:12px}}
+@media(max-width:480px){.scr{position:relative;left:0;width:100%;margin-top:-40px}.media{padding-bottom:28px}.sample{bottom:0}}
+</style>
+<section class="band px" id="practices">
+  <div class="in">
+    <p class="lab">Practices</p>
+    <h2 class="h2">Four practices, one Center of Excellence</h2>
+    <div class="tabs" role="tablist" aria-label="Practices">
+      <button role="tab" id="t-staffing" aria-controls="staffing" data-p="staffing">US Staffing</button>
+      <button role="tab" id="t-real-estate" aria-controls="real-estate" data-p="real-estate">Commercial Real Estate</button>
+      <button role="tab" id="t-supply-chain" aria-controls="supply-chain" data-p="supply-chain">Supply Chain Strategy</button>
+      <button role="tab" id="t-gcc" aria-controls="gcc" data-p="gcc">GCC for SMEs</button>
+    </div>
+
+    <article class="pp" id="staffing" role="tabpanel" aria-labelledby="t-staffing">
+      <div>
+        <h3>More placements, not more recruiters</h3>
+        <p class="lead">A dedicated Kochi team works your requisitions in your ATS, under your brand, during your hours. Kochi works 10 pm to 8 am Eastern, so shortlists are ready when your recruiters log in.</p>
+        <ul class="pts">
+          <li><b>AI agents</b> source and screen; <b>analysts</b> review every shortlist.</li>
+          <li><b>Your recruiters</b> spend their day on clients and closes.</li>
+          <li><b>90-day pilot</b> on one desk, success fee only. Vivrm funds the setup.</li>
+        </ul>
+        <div class="kp">
+          <div><b>4×</b><span>AI use at top-growth firms</span><em>Bullhorn GRID 2026</em></div>
+          <div><b>10%</b><span>have AI across the workflow</span><em>Bullhorn GRID 2026</em></div>
+          <div><b>90 days</b><span>pilot on one desk</span><em>success fee only</em></div>
+          <div><b>$0</b><span>upfront setup cost</span><em>Vivrm funds the center</em></div>
+        </div>
+      </div>
+      <div class="media">
+        <img src="https://images.unsplash.com/photo-1588873281272-14886ba1f737?auto=format&amp;fit=max&amp;q=72&amp;w=1600" srcset="https://images.unsplash.com/photo-1588873281272-14886ba1f737?auto=format&amp;fit=max&amp;q=72&amp;w=800 800w, https://images.unsplash.com/photo-1588873281272-14886ba1f737?auto=format&amp;fit=max&amp;q=72&amp;w=1200 1200w, https://images.unsplash.com/photo-1588873281272-14886ba1f737?auto=format&amp;fit=max&amp;q=72&amp;w=1600 1600w" sizes="(max-width: 900px) 100vw, 60vw" alt="Recruiter on a video interview with a candidate" loading="lazy">
+        <div class="scr" role="img" aria-label="Sample screen: overnight shortlist for a senior data engineer role, four candidates with match scores, all analyst checked">
+          <header><span>Shortlist · Senior Data Engineer</span><span class="tag">Ready 7:30 am ET</span></header>
+          <div class="row hi"><span>Candidate 1<small>8 yrs · Python, Spark</small></span><span class="bar" style="--w:92%"><i></i></span><span class="ok">92 ✓</span></div>
+          <div class="row"><span>Candidate 2<small>6 yrs · AWS, dbt</small></span><span class="bar" style="--w:88%"><i></i></span><span class="ok">88 ✓</span></div>
+          <div class="row"><span>Candidate 3<small>9 yrs · Azure, SQL</small></span><span class="bar" style="--w:85%"><i></i></span><span class="ok">85 ✓</span></div>
+          <div class="row"><span>Candidate 4<small>5 yrs · Kafka, Scala</small></span><span class="bar" style="--w:79%"><i></i></span><span class="ok">79 ✓</span></div>
+          <footer>240 screened overnight · 4 shortlisted · all analyst checked</footer>
+        </div>
+        <p class="sample">Sample screen</p>
+      </div>
+    </article>
+
+    <article class="pp" id="real-estate" role="tabpanel" aria-labelledby="t-real-estate" hidden>
+      <div>
+        <h3>Location, lease and portfolio decisions</h3>
+        <p class="lead">Most firms are piloting AI; few get results, because the data is scattered. We fix the data first, then model the decision.</p>
+        <ul class="pts">
+          <li><b>Location</b>: submarkets, parcels, drive-time coverage.</li>
+          <li><b>Labor shed</b>: who can staff the site, at what wage.</li>
+          <li><b>Leases and portfolio</b>: renew, relocate, consolidate, exit; buy, hold or sell.</li>
+        </ul>
+        <div class="kp">
+          <div><b>90%</b><span>of CRE firms piloting AI</span><em>JLL survey 2025</em></div>
+          <div><b>5%</b><span>have met all AI goals</span><em>JLL survey 2025</em></div>
+          <div><b>36</b><span>person data and AI CoE</span><em>led at a global CRE firm</em></div>
+          <div><b>50K+</b><span>users of a GenAI product</span><em>pilot to scale in 6 months</em></div>
+        </div>
+      </div>
+      <div class="media">
+        <img src="https://images.unsplash.com/photo-1547482812-2432c5425f2c?auto=format&amp;fit=max&amp;q=72&amp;w=1600" srcset="https://images.unsplash.com/photo-1547482812-2432c5425f2c?auto=format&amp;fit=max&amp;q=72&amp;w=800 800w, https://images.unsplash.com/photo-1547482812-2432c5425f2c?auto=format&amp;fit=max&amp;q=72&amp;w=1200 1200w, https://images.unsplash.com/photo-1547482812-2432c5425f2c?auto=format&amp;fit=max&amp;q=72&amp;w=1600 1600w" sizes="(max-width: 900px) 100vw, 60vw" alt="Aerial view of city blocks" loading="lazy">
+        <div class="scr" role="img" aria-label="Sample screen: site ranking for a distribution hub, Site B scores 91 with the best labor reach">
+          <header><span>Site ranking · Distribution hub</span><small>3 candidates</small></header>
+          <div class="row hi"><span>Site B<small>38 min drive · 142K workers</small></span><span class="bar" style="--w:91%"><i></i></span><span class="ok">91</span></div>
+          <div class="row"><span>Site A<small>45 min drive · 96K workers</small></span><span class="bar" style="--w:72%"><i></i></span><span>72</span></div>
+          <div class="row"><span>Site C<small>52 min drive · 71K workers</small></span><span class="bar" style="--w:64%"><i></i></span><span>64</span></div>
+          <footer>Scores weigh labor reach, wage, drive time and lease cost</footer>
+        </div>
+        <p class="sample">Sample screen</p>
+      </div>
+    </article>
+
+    <article class="pp" id="supply-chain" role="tabpanel" aria-labelledby="t-supply-chain" hidden>
+      <div>
+        <h3>Design the network, keep it current</h3>
+        <p class="lead">Where you make, store and ship from sets most of your cost. A standing team keeps the model live, instead of a study every few years.</p>
+        <ul class="pts">
+          <li><b>Network design</b>: plants, DCs and customer flows.</li>
+          <li><b>Inventory and transport</b>: stock by SKU and site, routes and fleet.</li>
+          <li><b>Resilience</b>: test demand shifts and site failures before they happen.</li>
+        </ul>
+        <div class="kp">
+          <div><b>10–15%</b><span>lower logistics costs</span><em>network optimization · McKinsey</em></div>
+          <div><b>5–15%</b><span>annual cost avoidance</span><em>network design · SCMR 2025</em></div>
+          <div><b>$1B</b><span>capital plan optimized</span><em>10-year manufacturing strategy</em></div>
+          <div><b>800</b><span>cities in one network design</span><em>India greenfield distribution</em></div>
+        </div>
+      </div>
+      <div class="media">
+        <img src="https://images.unsplash.com/photo-1769144256181-698b8f807066?auto=format&amp;fit=max&amp;q=72&amp;w=1600" srcset="https://images.unsplash.com/photo-1769144256181-698b8f807066?auto=format&amp;fit=max&amp;q=72&amp;w=800 800w, https://images.unsplash.com/photo-1769144256181-698b8f807066?auto=format&amp;fit=max&amp;q=72&amp;w=1200 1200w, https://images.unsplash.com/photo-1769144256181-698b8f807066?auto=format&amp;fit=max&amp;q=72&amp;w=1600 1600w" sizes="(max-width: 900px) 100vw, 60vw" alt="Container ship being loaded under port cranes, seen from above" loading="lazy">
+        <div class="scr" aria-label="Sample screen: network scenario comparing today with an optimized network">
+          <header><span>Network scenario</span><span class="seg" role="group" aria-label="Scenario"><button aria-pressed="true" data-sc="0">Today</button><button aria-pressed="false" data-sc="1">Optimized</button></span></header>
+          <div class="met">
+            <div><b id="m-cost">100</b><small>cost index</small></div>
+            <div><b id="m-dc">3</b><small>DCs open</small></div>
+            <div><b>95%</b><small>service level</small></div>
+          </div>
+          <div class="row"><span>Network cost</span><span class="bar"><i id="m-bar" style="width:100%"></i></span><span id="m-pct">100</span></div>
+          <footer id="m-note">Today: three DCs with overlapping coverage</footer>
+        </div>
+        <p class="sample">Sample screen</p>
+      </div>
+    </article>
+
+    <article class="pp" id="gcc" role="tabpanel" aria-labelledby="t-gcc" hidden>
+      <div>
+        <h3>Your own team in India, built for you</h3>
+        <p class="lead">Mid-sized companies now run their own India centers. We build, operate and, when you are ready, transfer one to you.</p>
+        <ul class="pts">
+          <li><b>Assess</b>: business case and the right first roles.</li>
+          <li><b>Build and operate</b>: entity, office, hiring, delivery to agreed KPIs.</li>
+          <li><b>Transfer</b>: your team and assets, on your timeline.</li>
+        </ul>
+        <div class="kp">
+          <div><b>480+</b><span>mid-market GCCs in India</span><em>Nasscom–Zinnov 2025</em></div>
+          <div><b>27%</b><span>of GCCs are mid-market</span><em>Nasscom–Zinnov 2025</em></div>
+          <div><b>8–12%</b><span>tier-2 city attrition</span><em>vs 18–22% in tier-1 · foundit</em></div>
+          <div><b>10–35%</b><span>lower living costs</span><em>tier-2 vs tier-1 · JLL</em></div>
+        </div>
+      </div>
+      <div class="media">
+        <img src="https://images.unsplash.com/photo-1770816307800-72ba937620fe?auto=format&amp;fit=max&amp;q=72&amp;w=1600" srcset="https://images.unsplash.com/photo-1770816307800-72ba937620fe?auto=format&amp;fit=max&amp;q=72&amp;w=800 800w, https://images.unsplash.com/photo-1770816307800-72ba937620fe?auto=format&amp;fit=max&amp;q=72&amp;w=1200 1200w, https://images.unsplash.com/photo-1770816307800-72ba937620fe?auto=format&amp;fit=max&amp;q=72&amp;w=1600 1600w" sizes="(max-width: 900px) 100vw, 60vw" alt="Bright, empty open-plan office with long tables" loading="lazy">
+        <div class="scr" role="img" aria-label="Sample screen: team ramp from 5 people at assessment to 40 at transfer">
+          <header><span>Team ramp · build, operate, transfer</span><small>people</small></header>
+          <div class="row"><span>Assess<small>months 0–2</small></span><span class="bar" style="--w:12.5%"><i></i></span><span>5</span></div>
+          <div class="row"><span>Build<small>months 2–6</small></span><span class="bar" style="--w:37.5%"><i></i></span><span>15</span></div>
+          <div class="row"><span>Operate<small>months 6–24</small></span><span class="bar" style="--w:100%"><i></i></span><span>40</span></div>
+          <div class="row hi"><span>Transfer<small>when you are ready</small></span><span class="bar" style="--w:100%"><i></i></span><span class="ok">40 yours</span></div>
+          <footer>Vivrm handles entity, office, payroll, hiring, IT and delivery</footer>
+        </div>
+        <p class="sample">Sample screen</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+.models{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(28px,4vw,48px);border-top:1px solid var(--line)}
+.models div{padding:22px 24px 26px 0;margin-right:24px;border-right:1px solid var(--line)}
+.models div:last-child{border-right:0;margin-right:0}
+.models b{display:block;font:400 24px "Inter Tight",sans-serif;letter-spacing:-.01em}
+.models p{color:var(--mute);font-size:15px;margin-top:6px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{position:relative;min-height:440px;padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;justify-content:flex-end;gap:18px;overflow:hidden;background:var(--bg2)}
+.card>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.card:hover>img{transform:scale(1.03)}
+.card.ph::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,9,15,.95) 0%,rgba(7,9,15,.6) 55%,rgba(7,9,15,.15));z-index:1}
+.card>*:not(img){position:relative;z-index:2}
+.card h3{font:400 clamp(26px,2.4vw,34px)/1.1 "Inter Tight",sans-serif;letter-spacing:-.02em}
+.card p{color:#cfd3da;max-width:30em}
+.tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.tl li{padding:14px 10px 0 0;font-size:14px;color:var(--mute)}
+.tl b{display:block;color:var(--ink);font-weight:500}
+.card .btn{align-self:flex-start}
+@media(max-width:900px){.models{grid-template-columns:repeat(2,minmax(0,1fr))}.models div:nth-child(2){border-right:0;margin-right:0}.duo{grid-template-columns:1fr}}
+@media(max-width:480px){.models{grid-template-columns:1fr}.models div{border-right:0;margin-right:0;border-bottom:1px solid var(--line)}.tl{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:12px}}
+</style>
+<section class="band" id="work">
+  <div class="in">
+    <p class="lab">Ways to work</p>
+    <h2 class="h2">Start small, then grow the team that works</h2>
+    <div class="models">
+      <div><b>Pilot</b><p>One desk or decision, a few weeks.</p></div>
+      <div><b>Managed CoE</b><p>A standing team reporting to you.</p></div>
+      <div><b>Build &amp; transfer</b><p>Your own center, handed over.</p></div>
+      <div><b>Partnership</b><p>Aligned incentives, long term.</p></div>
+    </div>
+    <div class="duo">
+      <article class="card">
+        <h3>A 90-day pilot on one desk</h3>
+        <p>Pick one desk or one decision. We set up the team and tools, run it with weekly results, and review together at day 90.</p>
+        <ol class="tl">
+          <li><b>Week 1</b>Scope one desk or decision</li>
+          <li><b>Weeks 2–4</b>Set up data, tools, team</li>
+          <li><b>Weeks 5–12</b>Run it, weekly results</li>
+          <li><b>Day 90</b>Scale, change or stop</li>
+        </ol>
+        <a class="btn w" href="#contact">Start a pilot</a>
+      </article>
+      <article class="card ph">
+        <img src="https://images.unsplash.com/photo-1770816307800-72ba937620fe?auto=format&amp;fit=max&amp;q=72&amp;w=1600" srcset="https://images.unsplash.com/photo-1770816307800-72ba937620fe?auto=format&amp;fit=max&amp;q=72&amp;w=800 800w, https://images.unsplash.com/photo-1770816307800-72ba937620fe?auto=format&amp;fit=max&amp;q=72&amp;w=1200 1200w, https://images.unsplash.com/photo-1770816307800-72ba937620fe?auto=format&amp;fit=max&amp;q=72&amp;w=1600 1600w" sizes="(max-width: 900px) 100vw, 60vw" alt="" loading="lazy" style="object-position:30% center">
+        <h3>Your own center, when you are ready</h3>
+        <p>We build and operate a dedicated team in Kochi to agreed KPIs, then transfer the people and assets to you on your timeline.</p>
+        <a class="btn" href="#gcc">See GCC for SMEs</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.kochi{position:relative;min-height:min(86svh,760px);display:flex;align-items:flex-end;overflow:hidden}
+.kochi>img{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;object-position:center 62%}
+.kochi::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(7,9,15,.92) 0%,rgba(7,9,15,.7) 42%,rgba(7,9,15,.1) 80%),linear-gradient(0deg,rgba(7,9,15,.9),rgba(7,9,15,0) 45%)}
+.kochi .in{position:relative;z-index:2;width:100%}
+.kochi .h2{max-width:13ch}
+.kochi p.t{color:#d5d8de;max-width:32em;margin-top:18px;font-size:17px}
+.ks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:40px;border-top:1px solid rgba(255,255,255,.25);max-width:880px}
+.ks div{padding:20px 20px 4px 0}
+.ks b{display:block;font:400 clamp(30px,3vw,44px)/1 "Inter Tight",sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.ks span{display:block;font-size:14.5px;margin-top:8px}
+.ks em{display:block;font-size:13px;font-style:normal;color:#c2c7d0}
+@media(max-width:700px){.kochi::before{background:linear-gradient(0deg,rgba(7,9,15,.96) 0%,rgba(7,9,15,.75) 60%,rgba(7,9,15,.3))}.ks{grid-template-columns:1fr}}
+</style>
+<section class="band kochi" id="kochi">
+  <img src="https://images.unsplash.com/photo-1645680149311-5a00ae5a2b2a?auto=format&amp;fit=max&amp;q=72&amp;w=1600" srcset="https://images.unsplash.com/photo-1645680149311-5a00ae5a2b2a?auto=format&amp;fit=max&amp;q=72&amp;w=800 800w, https://images.unsplash.com/photo-1645680149311-5a00ae5a2b2a?auto=format&amp;fit=max&amp;q=72&amp;w=1200 1200w, https://images.unsplash.com/photo-1645680149311-5a00ae5a2b2a?auto=format&amp;fit=max&amp;q=72&amp;w=1600 1600w" sizes="100vw" alt="Chinese fishing nets in Kochi at sunrise" loading="lazy">
+  <div class="in">
+    <p class="lab">Why Kochi</p>
+    <h2 class="h2">Steadier teams, at a lower cost</h2>
+    <p class="t">Kochi is a tier-2 city on India's southwest coast. Teams there stay longer and cost less than in tier-1 cities, and they work while your US desk sleeps.</p>
+    <div class="ks">
+      <div><b>8–12%</b><span>annual attrition in tier-2 cities</span><em>vs 18–22% in tier-1 · foundit via HCLTech</em></div>
+      <div><b>10–35%</b><span>lower living costs</span><em>tier-2 vs tier-1 · JLL</em></div>
+      <div><b>10p–8a</b><span>Kochi working hours, US Eastern</span><em>shortlists ready by morning</em></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.lead2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);margin-top:clamp(36px,5vw,56px);align-items:start}
+.teams{display:grid;gap:22px}
+.tm{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;align-items:end}
+.tm span{font-size:15.5px}
+.tm span small{display:block;color:var(--mute);font-size:13.5px}
+.tm b{font:400 34px/1 "Inter Tight",sans-serif;letter-spacing:-.02em}
+.tm i{grid-column:1/-1;height:4px;background:rgba(255,255,255,.1);position:relative}
+.tm i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);background:var(--ink)}
+.tm.g i::after{background:var(--gold)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
+.facts div{padding:18px 16px 18px 0;border-bottom:1px solid var(--line)}
+.facts div:nth-child(odd){border-right:1px solid var(--line)}
+.facts div:nth-child(even){padding-left:18px}
+.facts b{display:block;font:400 32px/1 "Inter Tight",sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.facts span{display:block;font-size:14.5px;margin-top:8px}
+.facts em{display:block;font-size:13px;font-style:normal;color:var(--mute)}
+.ind{margin-top:20px;color:var(--mute);font-size:15px}
+.ind b{color:var(--ink);font-weight:500}
+@media(max-width:860px){.lead2{grid-template-columns:1fr}}
+</style>
+<section class="band px" id="leadership">
+  <div class="in">
+    <p class="lab">Leadership</p>
+    <div class="split">
+      <h2 class="h2">Led by a builder of India CoEs</h2>
+      <div class="txt">
+        <p>Abraham Joseph has spent <b>30 years in data, analytics and AI</b>, including 12 years working in the US, and has built India-based CoEs for three global organizations.</p>
+        <p>Vivrm Solutions Pvt. Ltd. has provided data and analytics advisory since 2019 and runs an AI and data learning program of more than 100 courses. MBA in Finance and Accounting, University of Illinois Urbana-Champaign.</p>
+      </div>
+    </div>
+    <div class="lead2">
+      <div class="teams" aria-label="Teams built and led, by number of people">
+        <div class="tm g" style="--w:100%"><span>Big Four D&amp;A unit<small>grew from 100 in six years</small></span><b>450</b><i></i></div>
+        <div class="tm" style="--w:11.1%"><span>Supply chain analytics CoE<small>three global regions</small></span><b>~50</b><i></i></div>
+        <div class="tm" style="--w:8%"><span>Global CRE data and AI CoE<small>GenAI product with 50K+ users</small></span><b>36</b><i></i></div>
+      </div>
+      <div>
+        <div class="facts">
+          <div><b>30 yrs</b><span>in data and AI</span><em>12 of them in the US</em></div>
+          <div><b>3</b><span>India CoEs built</span><em>for global organizations</em></div>
+          <div><b>2019</b><span>data and analytics advisory since</span><em>Vivrm Solutions Pvt. Ltd.</em></div>
+          <div><b>100+</b><span>course AI and data program</span><em>run by Vivrm</em></div>
+        </div>
+        <p class="ind"><b>Industries:</b> staffing, commercial real estate, manufacturing, supply chain, banking, insurance and distribution.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cta{border-top:1px solid var(--line)}
+.ctag{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end}
+.cta .h2{font-size:clamp(38px,5vw,72px)}
+.ct{display:grid;gap:6px;font-size:16px}
+.ct a{color:var(--ink);text-decoration-color:var(--gold);text-underline-offset:4px}
+.ct span{color:var(--mute)}
+.ct .btn{margin-top:18px;justify-self:start}
+@media(max-width:800px){.ctag{grid-template-columns:1fr}}
+</style>
+<section class="band cta" id="contact">
+  <div class="in ctag">
+    <h2 class="h2">Start with one desk and one decision.</h2>
+    <div class="ct">
+      <a href="mailto:abrahamj@vivrm.com">abrahamj@vivrm.com</a>
+      <a href="https://www.linkedin.com/in/abrahamjoseph79/">linkedin.com/in/abrahamjoseph79</a>
+      <span>Kochi, India · Atlanta, USA</span>
+      <a class="btn w" href="mailto:abrahamj@vivrm.com?subject=Vivrm%20pilot">Email to start a pilot</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{border-top:1px solid var(--line);padding-bottom:32px}
+.fcols{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px}
+.fcols h4{margin:0 0 12px;font:500 14px Inter,sans-serif;color:var(--ink)}
+.fcols a,.fcols span{display:block;color:var(--mute);text-decoration:none;font-size:14.5px;padding:4px 0}
+.fcols a:hover{color:var(--ink)}
+.fb{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;border-top:1px solid var(--line);margin-top:44px;padding-top:20px;font-size:13px;color:var(--mute)}
+@media(max-width:800px){.fcols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<footer class="band foot">
+  <div class="in">
+    <div class="fcols">
+      <div><a class="logo" href="#home" aria-label="Vivrm home" style="padding:0;color:var(--ink)">v<span class="ii"></span>vrm</a><span style="margin-top:14px;max-width:24em">An AI, data and analytics Center of Excellence in Kochi, serving US businesses.</span></div>
+      <div><h4>Practices</h4><a href="#staffing">US Staffing</a><a href="#real-estate">Commercial Real Estate</a><a href="#supply-chain">Supply Chain Strategy</a><a href="#gcc">GCC for SMEs</a></div>
+      <div><h4>Company</h4><a href="#work">Ways to work</a><a href="#kochi">Why Kochi</a><a href="#leadership">Leadership</a></div>
+      <div><h4>Contact</h4><a href="mailto:abrahamj@vivrm.com">abrahamj@vivrm.com</a><a href="https://www.linkedin.com/in/abrahamjoseph79/">LinkedIn</a><span>Kochi, India</span><span>Atlanta, USA</span></div>
+    </div>
+    <div class="fb"><span>© 2026 Vivrm Solutions Pvt. Ltd. Vivrm means knowledge.</span><span>Photos: Nick Fewings, Anastassia Anufrieva, Dylan Ferreira, Shai Pal, Daniel Miksha, Tim Schmidbauer and Avin CP on Unsplash. Product screens are samples.</span></div>
+  </div>
+</footer>
+
+<script>
+{
+const pids=['staffing','real-estate','supply-chain','gcc'];
+const tabs=[...document.querySelectorAll('.tabs button')];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const pick=(id,focus)=>{tabs.forEach(b=>{const on=b.dataset.p===id;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;if(on&&focus)b.focus();});pids.forEach(p=>{document.getElementById(p).hidden=p!==id;});};
+tabs.forEach((b,i)=>{b.onclick=()=>pick(b.dataset.p);b.onkeydown=e=>{if(e.key==='ArrowRight'){e.preventDefault();pick(pids[(i+1)%4],true);}if(e.key==='ArrowLeft'){e.preventDefault();pick(pids[(i+3)%4],true);}};});
+const fromHash=()=>{const h=location.hash.slice(1);if(pids.includes(h)){pick(h);document.getElementById('practices').scrollIntoView({behavior:RM?'auto':'smooth'});}};
+pick('staffing');fromHash();
+addEventListener('hashchange',fromHash);
+const sc=[{c:100,d:3,n:'Today: three DCs with overlapping coverage'},{c:88,d:2,n:'Optimized: one DC closed, flows rebalanced, service kept'}];
+document.querySelectorAll('[data-sc]').forEach(b=>b.onclick=()=>{const s=sc[+b.dataset.sc];document.querySelectorAll('[data-sc]').forEach(x=>x.setAttribute('aria-pressed',x===b));document.getElementById('m-cost').textContent=s.c;document.getElementById('m-pct').textContent=s.c;document.getElementById('m-dc').textContent=s.d;document.getElementById('m-bar').style.width=s.c+'%';document.getElementById('m-note').textContent=s.n;});
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+menu.onclick=()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o);};
+nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}});
+}
+</script>
+</body>
+</html>
